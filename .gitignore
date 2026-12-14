@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pem
+*.key
+credentials.json
+
+transcripts/*
+!transcripts/README.md
